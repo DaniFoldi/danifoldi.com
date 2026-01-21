@@ -72,6 +72,6 @@
 		"tailwindcss": "^4",
 		"tw-animate-css": "^1.3.4",
 		"typescript": "^5",
-		"wrangler": "^4.22.0"
+		"wrangler": "^4.59.1"
 	}
 }
